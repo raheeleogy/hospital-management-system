@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - City Care Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="site-header">
+        <div class="container header-content">
+            <div class="logo-box">
+                <span class="logo-icon">+</span>
+                <span class="hospital-name">FUUAST MEDICAL CENTER</span>
+            </div>
+            <nav class="main-nav">
+                <a href="index.html">Back to Home</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ================= ADMIN LOGIN FORM ================= -->
+    <main class="auth-container">
+        <div class="form-card">
+            <h2>Admin Login</h2>
+            <p class="form-note">Authorized hospital administrators only.</p>
+
+            <form id="adminLoginForm">
+                <label for="adminUsername">Admin Username:</label>
+                <input type="text" id="adminUsername" placeholder="Enter admin username" required>
+
+                <label for="adminPassword">Password:</label>
+                <input type="password" id="adminPassword" placeholder="Enter password" required>
+
+                <button type="submit" class="btn full-width">Login</button>
+            </form>
+
+            <!-- Login result message -->
+            <p id="adminLoginMessage" class="status-message"></p>
+
+            <!-- Demo credentials hint for testing -->
+            <p class="demo-hint">Demo: Username <strong>admin</strong> | Password <strong>admin123</strong></p>
+            <p class="back-link"><a href="index.html">&larr; Back to Home</a></p>
+        </div>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+        <div class="container">
+            <p><strong>FUUAST MEDICAL CENTER</strong> &copy; 2026</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Care Hospital - Home</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= HEADER & NAVIGATION ================= -->
+    <header class="site-header">
+        <div class="container header-content">
+  
+            <div class="logo-box">
+                <span class="logo-icon">+</span>
+                <span class="hospital-name">FUUAST Medical Center</span>
+            </div>
+
+            <!-- Navigation Links and Login Buttons -->
+            <nav class="main-nav">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#doctors">Doctors</a>
+                <a href="#contact">Contact</a>
+                <a href="login.html" class="nav-btn">User Login</a>
+                <a href="admin-login.html" class="nav-btn admin-btn">Admin Login</a>
+            </nav>
+        </div>
+    </header>
+
+
+    
+    <section id="home" class="welcome-section">
+        <div class="container">
+            <h1>Welcome to FUUAST MEDICAL CENTER</h1>
+            <p class="welcome-message">
+                Caring for your health with simple, reliable, and friendly medical services.
+            </p>
+            <p>
+                This is a community healthcare center focused on providing basic medical checkups, emergency care, and consultation services for patients and families.
+            </p>
+            <!-- Hospital Building Image -->
+            <div class="hospital-image-box">
+                <img src="images/hospital.jpg" alt="City Care Hospital Building" class="hospital-img">
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="about" class="page-section light-bg">
+        <div class="container">
+            <h2>About Our Hospital</h2>
+            <p>
+                Yeah Hospital 20026 mein bana hei with the help of FUUAST Software Engineering Students.
+                The project idea is proposed by Bilal Hussain and implemented by Hashir Hashmi, Raheel , and Ammar in the supervision of Mam Azqa. 
+            </p>
+            <p>
+                We offer outpatient consultations, emergency first aid, diagnostic laboratory tests, and an in-house pharmacy so patients can get essential care under one roof. (This website is currently under development as a university semester project.)
+            </p>
+        </div>
+    </section>
+
+   
+
+    <section id="services" class="page-section">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="box-grid">
+                <div class="info-box">
+                    <h3>Emergency</h3>
+                    <p>24/7 basic emergency care and urgent medical attention for patients.</p>
+                </div>
+                <div class="info-box">
+                    <h3>General Checkup</h3>
+                    <p>Routine health checkups and general physician consultations.</p>
+                </div>
+                <div class="info-box">
+                    <h3>Cardiology</h3>
+                    <p>Heart health checkups, blood pressure monitoring, and consultation.</p>
+                </div>
+                <div class="info-box">
+                    <h3>Laboratory</h3>
+                    <p>Basic blood tests, urine tests, and routine medical diagnostics.</p>
+                </div>
+                <div class="info-box">
+                    <h3>Pharmacy</h3>
+                    <p>In-house pharmacy providing prescribed medicines for patients.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= DOCTORS AND STAFF SECTION ================= -->
+    <section id="doctors" class="page-section light-bg">
+        <div class="container">
+            <h2>Doctors and Staff</h2>
+            <div class="box-grid">
+                <!-- Dr. Hashir Hashmi with temporary doctor photo -->
+                <div class="staff-box">
+                    <img src="images/1002.jpg" alt="Dr. Hashir Hashmi" class="staff-img">
+                    <h3>Dr. Hashir Hashmi</h3>
+                    <p>Senior Consultant</p>
+                </div>
+
+                <!-- Other staff members using simple placeholder image -->
+                <div class="staff-box">
+                    <img src="images/other-doctors.jpg" alt="Dr. Bilal Hussain" class="staff-img">
+                    <h3>Dr. Bilal Hussain</h3>
+                    <p>Consultant</p>
+                </div>
+
+                <div class="staff-box">
+                    <img src="images/other-doctors.jpg" alt="Supervisor Azqa" class="staff-img">
+                    <h3>Supervisor Azqa</h3>
+                    <p>Supervisor</p>
+                </div>
+
+                <div class="staff-box">
+                    <img src="images/other-doctors.jpg" alt="Incharge Ammar Toheed" class="staff-img">
+                    <h3>Incharge Ammar Toheed</h3>
+                    <p>Incharge</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section id="contact" class="page-section">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-wrapper">
+                <!-- Editable Placeholder Contact Info -->
+                <div class="contact-info">
+                    <h3>Hospital Information</h3>
+                    <p><strong>Address:</strong> FUUAST Campus, Islamabad</p>
+                    <p><strong>Phone:</strong> +92 3351989483</p>
+                    <p><strong>Email:</strong> rahilabbass869@gmail.com</p>
+                </div>
+
+                <!-- Simple Contact Form -->
+                <div class="contact-form-box">
+                    <h3>Send Us a Message</h3>
+                    <form id="contactForm">
+                        <label for="contactName">Name:</label>
+                        <input type="text" id="contactName" placeholder="Enter your name" required>
+
+                        <label for="contactEmail">Email:</label>
+                        <input type="email" id="contactEmail" placeholder="Enter your email" required>
+
+                        <label for="contactMessage">Message:</label>
+                        <textarea id="contactMessage" rows="4" placeholder="Write your message" required></textarea>
+
+                        <button type="submit" class="btn">Submit</button>
+                    </form>
+                    <p id="contactStatus" class="status-message"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+        <div class="container">
+            <p><strong>FUUAST MEDICAL CENTER</strong></p>
+            <p>Address: FUUAST Islamabad Campus | Phone: +92 3351989583 | Email: rahilabbass869@gmail.com</p>
+            <p>&copy; 2026 FUUAST MEDICAL CENTER. All rights reserved. (University Semester Project)</p>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
