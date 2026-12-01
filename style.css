@@ -43,15 +43,15 @@ body {
 
 .logo-icon {
     display: inline-block;
-    width: 34px;
-    height: 34px;
+    width: 60px;
+    height: 60px;
     line-height: 34px;
     text-align: center;
     background-color: #ffffff;
     color: #0066cc;
     font-size: 24px;
     font-weight: bold;
-    border-radius: 4px;
+    border-radius: 10px;
 }
 
 .hospital-name {
